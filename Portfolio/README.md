@@ -2,7 +2,7 @@
 
 A responsive personal portfolio built with HTML, CSS and JavaScript as part of my CodeAlpha Frontend Development internship (Task 3).
 
-Live Demo: (add your GitHub Pages link here after deployment)
+Live Demo: [View my portfolio](https://BabishaBJ248.github.io/codealpha_tasks/Portfolio/)
 
 ## Screenshot
 ![Portfolio](screenshot.jpeg)
